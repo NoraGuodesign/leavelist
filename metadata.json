@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Minimalist Leave Tracker",
+  "description": "A minimalist tool to parse Word documents locally, extract student leave requests using pattern matching, and export statistics to Excel/CSV.",
+  "requestFramePermissions": []
+}
